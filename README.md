@@ -51,6 +51,7 @@ Sleep data is scattered across proprietary apps that each report their own numbe
 - [GGIR](https://github.com/wadpac/GGIR) — R package for raw accelerometer data, the most widely cited tool in accelerometer-based sleep and physical-activity epidemiology.
 - [SleepPy](https://github.com/elyiorgos/sleeppy) — Processes multi-day raw accelerometer streams into per-day sleep reports and visualisations, implementing several published algorithms in a modular pipeline.
 - [wearipedia](https://github.com/Stanford-Health/wearipedia) — Unified Python interface for extracting data from consumer wearables, including several sleep-capable devices.
+- [OpenHoop](https://github.com/DarioDML/OpenHoop) — Android and iOS app for WHOOP 5.0 and MG bands that keeps the raw heart rate and motion on the phone, stages sleep with a documented model tested against 31 public sleep lab nights, and exports everything to CSV.
 
 ### Automatic Sleep Staging
 
