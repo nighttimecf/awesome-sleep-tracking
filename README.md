@@ -51,6 +51,7 @@ Sleep data is scattered across proprietary apps that each report their own numbe
 - [GGIR](https://github.com/wadpac/GGIR) — R package for raw accelerometer data, the most widely cited tool in accelerometer-based sleep and physical-activity epidemiology.
 - [SleepPy](https://github.com/elyiorgos/sleeppy) — Processes multi-day raw accelerometer streams into per-day sleep reports and visualisations, implementing several published algorithms in a modular pipeline.
 - [wearipedia](https://github.com/Stanford-Health/wearipedia) — Unified Python interface for extracting data from consumer wearables, including several sleep-capable devices.
+- [Z+](https://github.com/MIINGIJANG/Z-plus) — Apple Watch alarm that detects sleep onset from wrist motion (logistic regression, 31 subjects of the Sleep-Accel dataset) and rings a set number of hours after it; the watchOS app is an unverified draft, and I am its author.
 
 ### Automatic Sleep Staging
 
